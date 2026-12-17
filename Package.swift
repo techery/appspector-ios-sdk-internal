@@ -19,23 +19,23 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AppSpectorSDK",
-            url: "https://api.github.com/repos/techery/appspector-ios-sdk-internal/releases/assets/897219964.zip",
-            checksum: "cfeb6c9b23ab1361405027bd7f1ebeb7f2b433aab5e0b7a851a57625b785e785"
+            url: "https://api.github.com/repos/techery/appspector-ios-sdk-internal/releases/assets/897249621.zip",
+            checksum: "22d86b5927b2fb938a98b671ea9a45d0e41dc33411d1bdc6e0f3e102909f85cf"
         ),
         .binaryTarget(
             name: "AppSpectorSDKE2E",
-            url: "https://api.github.com/repos/techery/appspector-ios-sdk-internal/releases/assets/897220390.zip",
-            checksum: "5d5f6bf0f0a3c91fe589fb92a402d87b9e87cd44bcec7e14f5608b1f8a5bf0ca"
+            url: "https://api.github.com/repos/techery/appspector-ios-sdk-internal/releases/assets/897250103.zip",
+            checksum: "bc2d4a78875d68dad58f7c4a5ed98fa937e8dc1c5e52d84044bb63b0c31ae09e"
         ),
         .binaryTarget(
             name: "AppSpectorTVSDK",
-            url: "https://api.github.com/repos/techery/appspector-ios-sdk-internal/releases/assets/897221136.zip",
-            checksum: "fe2acd80d7cba59599c44aa4b23a6b2258868755455a2c86cfcbe283d88cabe9"
+            url: "https://api.github.com/repos/techery/appspector-ios-sdk-internal/releases/assets/897250519.zip",
+            checksum: "0d152c567797a64c97482271b1e38efd0c29eb0abd37345fa41e292caa6eda05"
         ),
         .binaryTarget(
             name: "AppSpectorOSXSDK",
-            url: "https://api.github.com/repos/techery/appspector-ios-sdk-internal/releases/assets/897219445.zip",
-            checksum: "15cfe3ccf7bfea6359eb8fcb4645781f5a448f5c80677794927b37722b3a322b"
+            url: "https://api.github.com/repos/techery/appspector-ios-sdk-internal/releases/assets/897249245.zip",
+            checksum: "d36d61e7af7bb8f4dadb81499d13ba3ce4d44ab6aa72e45223785112a52b5b10"
         ),
         .binaryTarget(
             name: "themis",
