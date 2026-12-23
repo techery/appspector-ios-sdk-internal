@@ -19,23 +19,23 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AppSpectorSDK",
-            url: "https://api.github.com/repos/techery/appspector-ios-sdk-internal/releases/assets/897249621.zip",
-            checksum: "22d86b5927b2fb938a98b671ea9a45d0e41dc33411d1bdc6e0f3e102909f85cf"
+            url: "https://github.com/techery/appspector-ios-sdk-internal/releases/download/1.5.1/AppSpectorSDK.xcframework.zip",
+            checksum: "802c6e8b90e37122b5e153a6a3ae1c7625e3c56e2a02992342fc99ee8618cdf8"
         ),
         .binaryTarget(
             name: "AppSpectorSDKE2E",
-            url: "https://api.github.com/repos/techery/appspector-ios-sdk-internal/releases/assets/897250103.zip",
-            checksum: "bc2d4a78875d68dad58f7c4a5ed98fa937e8dc1c5e52d84044bb63b0c31ae09e"
+            url: "https://github.com/techery/appspector-ios-sdk-internal/releases/download/1.5.1/AppSpectorSDKE2E.xcframework.zip",
+            checksum: "040448d54c2138e066dcc36ddcbbb2e062b985da51e18e31b39d70d73348fb38"
         ),
         .binaryTarget(
             name: "AppSpectorTVSDK",
-            url: "https://api.github.com/repos/techery/appspector-ios-sdk-internal/releases/assets/897250519.zip",
-            checksum: "0d152c567797a64c97482271b1e38efd0c29eb0abd37345fa41e292caa6eda05"
+            url: "https://github.com/techery/appspector-ios-sdk-internal/releases/download/1.5.1/AppSpectorTVSDK.xcframework.zip",
+            checksum: "14c2cb3a7526bbe6ceb5cf65fa9f8c6fc94acb4dd1855d55d715501278b1998d"
         ),
         .binaryTarget(
             name: "AppSpectorOSXSDK",
-            url: "https://api.github.com/repos/techery/appspector-ios-sdk-internal/releases/assets/897249245.zip",
-            checksum: "d36d61e7af7bb8f4dadb81499d13ba3ce4d44ab6aa72e45223785112a52b5b10"
+            url: "https://github.com/techery/appspector-ios-sdk-internal/releases/download/1.5.1/AppSpectorOSXSDK.xcframework.zip",
+            checksum: "d78db48ee0c9feac3f2e472d383181c8db47c786e2aa303182654fb2a54d3952"
         ),
         .binaryTarget(
             name: "themis",
