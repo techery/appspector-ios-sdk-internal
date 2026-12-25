@@ -10,8 +10,6 @@ let package = Package(
         .library(
             name: "AppSpector",
             targets: ["AppSpectorSDK", "AppSpectorTVSDK", "AppSpectorOSXSDK"]),
-        // End-to-end encrypted SDK. themis is listed here so Xcode links and embeds it:
-        // binary targets can't declare dependencies (swiftlang/swift-package-manager#4449)
         .library(
             name: "AppSpectorE2E",
             targets: ["AppSpectorSDKE2E", "themis"])
